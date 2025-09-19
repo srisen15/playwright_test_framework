@@ -1,0 +1,1 @@
+export const config = { baseURL: 'https://demo.playwright.dev/todomvc' };
